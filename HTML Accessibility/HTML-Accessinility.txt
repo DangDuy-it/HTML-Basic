@@ -1,0 +1,15 @@
+Accessibility Best Practices
+
+-   tabindex attribute: Used to make elements focusable and define the relative order in 
+which they should be navigated using the keyboard. It is important to never use the 
+tabindex attribute  with a value greater than 0. Instead, you should either use a value 
+of 0 or -1.
+<------------------------------------------->
+<------------------------------------------->
+-   accesskey attribute: Used to define a keyboard shortcut for an element. This can help
+users with mobility impairments navigate the website more easily
+<------------------------------------------->
+<------------------------------------------->
+
+WAI-ARIA, Roles, and Attributes
+
